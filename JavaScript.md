@@ -1,1 +1,1 @@
-Welcome to the SampleCodes wiki!
+JavaScriptのサンプルコード集
