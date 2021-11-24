@@ -78,5 +78,36 @@ https://www.javadrive.jp/python/string/index24.html
 # fメソッドを使った文字列の書式設定(python3.6以上)
 f"xxxx {値:書式指定子} xxxx"
 
+```
+
+# 文字列で提供されているメソッド
+
+``` 
+#　イテラブルオブジェクト(リストやタプルなど繰り返し可能なオブジェクト)の複数の文字列を指定した区切り文字で連結
+
+区切り文字.join(イテラブルオブジェクト)
+print(",".join(("Blue", "Red", "Green")))
+>> Blue,Red,Green
+
+# 大文字⇨小文字 
+str.lower()
+
+# 小文字⇨文字 
+str.upper()
+
+# 先頭大文字、他は小文字
+str.capitalize()
+
+# 先頭大文字、他は小文字
+str.capitalize()
+
+#  単語ご
+
 
 ```
+
+
+
+
+```
+
