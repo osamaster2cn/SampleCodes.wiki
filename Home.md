@@ -9,3 +9,6 @@
 
 * # Git
     * [Gitコマンド](https://github.com/osamaster2cn/SampleCodes/wiki/Git%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89)(Gitコマンドまとめ)
+
+* # Python
+    * [Python](https://github.com/osamaster2cn/SampleCodes/wiki/Python)(Pyhon文法まとめ)
