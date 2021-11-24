@@ -101,8 +101,11 @@ str.capitalize()
 # 先頭大文字、他は小文字
 str.capitalize()
 
-#  単語ご
+# 単語毎に最初の文字を大文字、他は小文字
+str.title()
 
+# 大文字⇨小文字/小文字⇨大文字
+str.swapcase()
 
 ```
 
