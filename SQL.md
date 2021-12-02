@@ -17,3 +17,11 @@ FLUSH PRIVILEGES;
 show databases;
 
 ```
+
+## MySQL インストール時の参考資料
+[【Mac】HomebrewでMySQLをインストールする方法](https://chiritsumo-blog.com/mac-mysql-install/)
+
+[[MySQL] ERROR 1045 (28000): Access denied for user ‘root’@’localhost’](https://blog.kuromusubi.com/develop/language/mysql/20180730-access-
+denied-root)
+
+[Sequel ProでMySQLにログインできない](https://qiita.com/ysk1o/items/7f0ca12ced72363f9448)
