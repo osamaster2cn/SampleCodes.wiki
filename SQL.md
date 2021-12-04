@@ -4,7 +4,7 @@
 mysql.server start
 
 # サーバ停止
-mysql.servier stop
+mysql.server stop
 
 # ログイン
 mysql -u [ユーザー名] -p [パスワード]
