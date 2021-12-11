@@ -16,11 +16,13 @@ FLUSH PRIVILEGES;
 -- データベース一覧
 SHOW DATABASES;
 
+USE データベース名
+
 -- データベース定義の表示
 SHOW CREATE TABLE tbl_name;
 
 -- csv表示
-mysql -uユーザ名 DB名 -pパスワード -e 'SQL文' -B | sed -e 's/\t/,/g'
+
 
 ```
 
@@ -33,3 +35,6 @@ denied-root)
 [Sequel ProでMySQLにログインできない](https://qiita.com/ysk1o/items/7f0ca12ced72363f9448)
 
 [MySQLのselect結果をコマンドライン上でカンマ区切りとかに](https://ryoff.hatenablog.com/entry/2013/01/07/145917)
+
+## MySQL エラー対処
+[MySQLでCSV出力しようとしたら --secure-file-priv option のエラーになった](https://qiita.com/kiyodori/items/7281a5bdcfbcbbe03c68)
