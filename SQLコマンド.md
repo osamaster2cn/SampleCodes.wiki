@@ -14,7 +14,9 @@ mysql -u root -ppassword
 FLUSH PRIVILEGES;
 
 # データベース一覧
-show databases;
+SHOW DATABASES;
+
+SHOW CREATE TABLE tbl_name;
 
 ```
 
