@@ -1,21 +1,22 @@
-# MySQLコマンド
+-- MySQLコマンド
 ``` 
-# サーバ起動
+-- サーバ起動
 mysql.server start
 
-# サーバ停止
+-- サーバ停止
 mysql.server stop
 
-# ログイン
+-- ログイン
 mysql -u [ユーザー名] -p [パスワード]
 mysql -u root -ppassword
 
-# 設定の反映
+-- 設定の反映
 FLUSH PRIVILEGES;
 
-# データベース一覧
+-- データベース一覧
 SHOW DATABASES;
 
+-- データベース定義の表示
 SHOW CREATE TABLE tbl_name;
 
 ```
