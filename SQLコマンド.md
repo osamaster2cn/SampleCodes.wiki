@@ -21,6 +21,13 @@ USE データベース名
 -- データベース定義の表示
 SHOW CREATE TABLE tbl_name;
 
+-- ヘッダー付きcsvファイル出力　
+SELECT 'カラム名' UNION
+SELECT * FROM テーブル名
+INTO OUTFILE 'csvファイル出力先'
+  FIELDS TERMINATED BY ','
+  OPTIONALLY ENCLOSED BY '"';
+
 ```
 
 ## MySQL インストール時の参考資料
