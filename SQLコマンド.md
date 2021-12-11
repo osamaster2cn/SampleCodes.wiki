@@ -21,9 +21,6 @@ USE データベース名
 -- データベース定義の表示
 SHOW CREATE TABLE tbl_name;
 
--- csv表示
-
-
 ```
 
 ## MySQL インストール時の参考資料
